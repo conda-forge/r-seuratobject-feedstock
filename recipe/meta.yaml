@@ -3,7 +3,7 @@
 
 package:
   name: r-seuratobject
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 11a748f7845115312021ee4e1e4c88f5a37546aa7d066f61652f09d81908f256
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
